@@ -1,0 +1,23 @@
+{
+  "name": "rest-api-checkpoint",
+  "version": "1.0.0",
+  "description": "API REST Node/Express/Mongoose - Checkpoint GoMyCode",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "rest",
+    "api",
+    "express",
+    "mongoose",
+    "gomycode"
+  ],
+  "author": "bellaange000",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "mongoose": "^8.24.14"
+  }
+}
